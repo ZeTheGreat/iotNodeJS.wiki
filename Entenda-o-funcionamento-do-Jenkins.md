@@ -3,19 +3,16 @@
 Jenkins é uma plataforma de integração contínua, que visa buildar, testar, entregar e publicar uma aplicação em desenvolvimento, de forma automática.
 
 No presente documento utilizaremos a imagem da [jenkins-blueocean](https://hub.docker.com/r/jenkinsci/blueocean), esta imagem é a mais atualizada e tem uma interface amigável.
-Lembrando que o container desta imagem encontra-se no servidor da nexus:
-
-[infos do servidor](https://trello.com/c/SWr82o3j/32-servidor-nexus-jenkins)
 
 ## Imagem personalizada
 
 Foi necessário, a criação de uma imagem para que após o estágio de publicação, um email fosse enviado para o administrador avisado-o que a aplicação encontra-se em produção.
 
-Para o serviço de [email](https://github.com/nexusbr/iotNodeJS/wiki/Email), criamos uma [imagem docker](https://cloud.docker.com/u/nexusteambr/repository/docker/nexusteambr/nexus-jenkins) a partir de uma [imagem](https://hub.docker.com/r/meetup/node-github) que continham node + git juntas, pois a imagem oficial do node, nao tinha git instalado para fazermos o merge (desenvolvimento => produção) posteriormente.
+Para o serviço de [email](https://github.com/nexusbr/iotNodeJS/wiki/Email), criamos uma imagem docker nossa do a partir de uma [imagem](https://hub.docker.com/r/meetup/node-github) que continham node, porém criamos a nossa pois a imagem oficial do node, nao tinha git instalado para fazermos o merge (desenvolvimento => produção) posteriormente.
 
-Tendo em mente que no estágio de entrega, é sempre criado um container novo para a disponibilização da aplicação, esta imagem for criada com o intuito de armazenar [informações](https://trello.com/c/t46njV0O/35-imagem-node-nexus) e variáveis de ambiente, como usuário, senha e remote do repositório do github, para que estas informações não fossem deletadas a cada criação de um novo container.
+Tendo em mente que no estágio de entrega, é sempre criado um container novo para a disponibilização da aplicação, esta imagem foi criada com o intuito de armazenar informações e variáveis de ambiente, como usuário, senha e remote do repositório do github, para que estas informações não fossem deletadas a cada criação de um novo container.
 
-Outra imagem foi criada através do blueocean para mandar email no final do processo de teste. clique [aqui](https://trello.com/c/UlBmETKr/36-imagem-jenkins-nexus) para acessar as informações.
+Outra imagem foi criada através do blueocean para mandar email no final do processo de teste
 
 ## Fuxograma
 
