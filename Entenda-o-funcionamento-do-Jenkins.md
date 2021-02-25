@@ -19,7 +19,7 @@ Outra imagem foi criada através do blueocean para mandar email no final do proc
 
 ## Fuxograma
 
-![Workflow](https://raw.githubusercontent.com/nexusbr/iotNodeJS/master/images/JEnkinsWOrflow.png)
+![Workflow](https://raw.githubusercontent.com/ZeTheGreat/iotNodeJS/master/images/JEnkinsWOrflow.png)
 
 ### Dev 
 Etapa onde a aplicação estará sendo desenvolvida, ou seja, a codificação em ambiente local utilizando o ambiente de desenvolvimento favorito.
