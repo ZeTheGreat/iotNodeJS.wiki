@@ -10,7 +10,7 @@ Na tela de inicio clique no botão `new`, depois `create new app`. Nomeie seu ap
 
 Na página do seu aplicativo vá em `Deploy` em `Deployment method` escolha **Github**. Entre em sua conta e dê as devidas permissões.
 
-Com o acesso do Github permitido, coloque o nome do repositório que está o código fonte do seu projeto, caso sua aplicação ainda não estiver no Github, entre [aqui](https://github.com/nexusbr/iotNodeJS/wiki/Subindo-sua-Aplica%C3%A7%C3%A3o-para-o-GitHub). 
+Com o acesso do Github permitido, coloque o nome do repositório que está o código fonte do seu projeto, caso sua aplicação ainda não estiver no Github, crie um repositório e suba
 
 Com isso feito, você pode escolher a a opção `Enable Automatic Deploys` para que toda vez que seu código no Github for atualizado, o Heroku também atualizará o servidor da aplicação.
 
