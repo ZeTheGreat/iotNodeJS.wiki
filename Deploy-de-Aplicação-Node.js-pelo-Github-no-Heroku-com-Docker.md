@@ -1,6 +1,6 @@
 # Deploy de Aplicação Node.js pelo Github no Heroku com Docker
 
-Antes de começar é preciso que você já tenha um projeto node.js base, portanto, caso você não tenha, crie um através deste [link](https://github.com/nexusbr/iotNodeJS/wiki/Node-no-Docker)
+Antes de começar é preciso que você já tenha um projeto node.js base, portanto, caso você não tenha, crie um através deste [link](https://github.com/ZeTheGreat/iotNodeJS/wiki/Node-no-Docker)
 
 ## Criando aplicação no Heroku
 
